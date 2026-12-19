@@ -74,4 +74,5 @@ foreach (string malformed in new[] { "{", """{"Mode":"invalid","Mode":"simulatio
     throw new Exception("Expected malformed or duplicate JSON properties to be rejected.");
 }
 
+checks += await InterruptedChecks.RunAsync();
 Console.WriteLine($"Replay validation passed: {checks} checks");

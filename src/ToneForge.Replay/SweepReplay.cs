@@ -5,7 +5,7 @@ namespace ToneForge.Replay;
 
 public sealed record ReplaySummary(int Reads, int Parameters, int Sentinels, int AuditRecords);
 
-public static class SweepReplay
+public static partial class SweepReplay
 {
     // Pin the exported sweep contract independently of changes to catalog iteration order.
     private static readonly string[] Sentinels = ["AmpType", "PanelGain", "SignalChainPattern"];
@@ -144,7 +144,7 @@ public static class SweepReplay
             throw new InvalidDataException($"{field} expected {expected}, got {actual.GetRawText()}.");
     }
 
-    // The only transport instantiated by this command. Recreate the RQ1 from
+    // Full-sweep transport. Recreate the RQ1 from
     // the catalog and feed the recorded DT1 back through the production decoder.
     private sealed class RecordedExchange(JsonElement entry) : IParameterReadSessionFactory, IParameterReadSession
     {

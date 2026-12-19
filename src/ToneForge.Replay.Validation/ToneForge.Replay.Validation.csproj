@@ -9,5 +9,6 @@
   <ItemGroup>
     <ProjectReference Include="../ToneForge.Replay/ToneForge.Replay.csproj" />
     <EmbeddedResource Include="../../examples/simulation-sweep.json" LogicalName="simulation-sweep.json" />
+    <EmbeddedResource Include="../../examples/interrupted-*.json" LogicalName="%(Filename)%(Extension)" />
   </ItemGroup>
 </Project>

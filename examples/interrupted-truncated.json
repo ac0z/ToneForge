@@ -1,0 +1,16 @@
+{
+  "Mode": "interrupted-simulation-v1",
+  "TimeoutMs": 100,
+  "Reads": [
+    {
+      "Key": "AmpType",
+      "Attempts": [
+        {
+          "SentMs": 0,
+          "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 20 00 00 00 01 5B F7",
+          "Events": []
+        }
+      ]
+    }
+  ]
+}

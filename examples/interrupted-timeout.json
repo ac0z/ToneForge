@@ -1,0 +1,38 @@
+{
+  "Mode": "interrupted-simulation-v1",
+  "TimeoutMs": 100,
+  "Reads": [
+    {
+      "Key": "AmpType",
+      "Attempts": [
+        {
+          "SentMs": 0,
+          "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 20 00 00 00 01 5B F7",
+          "Events": [
+            { "AtMs": 5, "Kind": "reply", "FromAttempt": 1, "Hex": "F0 41 00 00 00 00 33 12 00 00 04 20 04 58 F7" }
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "PanelGain",
+      "Attempts": [
+        {
+          "SentMs": 10,
+          "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 21 00 00 00 01 5A F7",
+          "Events": [
+            { "AtMs": 110, "Kind": "timeout", "FromAttempt": 1 }
+          ]
+        },
+        {
+          "SentMs": 115,
+          "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 21 00 00 00 01 5A F7",
+          "Events": [
+            { "AtMs": 120, "Kind": "reply", "FromAttempt": 1, "Hex": "F0 41 00 00 00 00 33 12 00 00 04 21 04 57 F7" },
+            { "AtMs": 130, "Kind": "reply", "FromAttempt": 2, "Hex": "F0 41 00 00 00 00 33 12 00 00 04 21 05 56 F7" }
+          ]
+        }
+      ]
+    }
+  ]
+}
