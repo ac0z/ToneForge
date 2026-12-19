@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/examples/">
+    <Project Path="examples/DelayLab/DelayLab.csproj" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/ToneForge.AppCore/ToneForge.AppCore.csproj" />
     <Project Path="src/ToneForge.Audio/ToneForge.Audio.csproj" />
