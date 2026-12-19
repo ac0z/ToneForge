@@ -577,6 +577,14 @@ internal static class Program
         var audioVm = new MainViewModel(audioSimSession, approval, presetDirectory,
             audioOutputDirectory: audioTestDirectory);
         await audioVm.InitializeAsync();
+        int beforeDemo = audioSimSession.Traffic.Count;
+        audioVm.SelectedResearchRead = audioVm.ResearchReadChoices.Single(choice => choice.Key == "DelayTime");
+        await audioVm.ResearchReadCommand.ExecuteAsync();
+        Check(audioVm.ResearchReadStatus.Contains("SANAL") &&
+            audioVm.ResearchReadStatus.Contains("ham 342") &&
+            audioVm.DiagnosticEntries.Count(entry => entry.Source == "SANAL RQ1") == 2 &&
+            audioSimSession.Traffic.Count == beforeDemo,
+            "desktop demo decodes the same two-byte delay as the simulated CLI sweep without port traffic");
         audioVm.SelectedAudioEndpoint = audioVm.AudioCaptureEndpoints.Single();
         await audioVm.RefreshAudioEndpointsCommand.ExecuteAsync();
         Check(audioVm.StartAudioRecordingCommand.CanExecute(null) &&

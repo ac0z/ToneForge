@@ -54,8 +54,8 @@ public sealed partial class MainViewModel
             if (selectedResearchRead is null || !ResearchReadChoices.Any(choice =>
                     ReferenceEquals(choice, selectedResearchRead)))
                 return "Önceden doğrulanmış tekil bir adres seçin.";
-            if (session.IsSimulation && researchReadFactoryOverride is null)
-                return "Sanal araştırma okuması için test fikstürü tanımlı değil.";
+            if (session.IsSimulation)
+                return "Sanal örnek verisi okunur. Fiziksel cihaza MIDI iletisi gönderilmez.";
             if (!session.IsSimulation && !PhysicalKatana50Confirmed)
                 return "Fiziksel etiketin KATANA-50 olduğunu işaretleyin.";
             return "Yalnız bir RQ1 gönderilir; sonuç ham adres değeridir, efekt etkinliği kanıtı değildir.";

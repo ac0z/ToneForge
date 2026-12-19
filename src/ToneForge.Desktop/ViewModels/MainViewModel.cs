@@ -72,7 +72,9 @@ public sealed partial class MainViewModel : INotifyPropertyChanged
             throw new ArgumentException(
                 "Araştırma okuma test taşıyıcısı yalnız sanal amfi oturumunda kullanılabilir.",
                 nameof(researchReadFactory));
-        researchReadFactoryOverride = researchReadFactory;
+        researchReadFactoryOverride = session.IsSimulation
+            ? researchReadFactory ?? SimulatedParameterReadSessionFactory.CreateDemo()
+            : null;
         if (audioCaptureService is not null && !session.IsSimulation)
             throw new ArgumentException("Sanal ses kaynağı yalnız sanal amfi oturumunda kullanılabilir.",
                 nameof(audioCaptureService));

@@ -61,6 +61,25 @@ public sealed class SimulatedParameterReadSessionFactory : IParameterReadSession
     public int SessionsOpened => Volatile.Read(ref opened);
     public int SessionsClosed => Volatile.Read(ref closed);
 
+    // Keep the desktop demo and CLI sweep on the same deterministic fixture.
+    // A plain constructor still requires explicit values for every test.
+    public static SimulatedParameterReadSessionFactory CreateDemo()
+    {
+        var simulator = new SimulatedParameterReadSessionFactory();
+        foreach (var parameter in UniversalParameterRegistry.Katana50.All
+                     .Where(p => p.ReadAccess != ParameterReadAccess.None))
+        {
+            simulator.SetValue(parameter.Key, parameter.Key switch
+            {
+                "TemporaryGain" => 95,
+                "NoiseSuppressorThreshold" => 47,
+                "DelayTime" => 342,
+                _ => 4
+            });
+        }
+        return simulator;
+    }
+
     public void SetValue(string key, int value)
     {
         UniversalParameterDescriptor parameter = UniversalParameterRegistry.Katana50.Require(key);

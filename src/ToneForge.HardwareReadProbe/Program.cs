@@ -167,18 +167,9 @@ static async Task<int> RunSweepAsync(bool physical, string outputPath, int timeo
     };
     try
     {
-        IParameterReadSessionFactory sessions;
-        if (physical) sessions = new WinMmParameterReadSessionFactory();
-        else
-        {
-            var simulated = new SimulatedParameterReadSessionFactory();
-            foreach (UniversalParameterDescriptor parameter in eligible)
-                simulated.SetValue(parameter.Key, parameter.Key switch {
-                    "TemporaryGain" => 95, "NoiseSuppressorThreshold" => 47,
-                    "DelayTime" => 342, _ => 4
-                });
-            sessions = simulated;
-        }
+        IParameterReadSessionFactory sessions = physical
+            ? new WinMmParameterReadSessionFactory()
+            : SimulatedParameterReadSessionFactory.CreateDemo();
         var engine = new ParameterReadEngine(sessions, audit);
         var baseline = new Dictionary<string, int>(StringComparer.Ordinal);
         for (int i = 0; i < ordered.Length; i++)
