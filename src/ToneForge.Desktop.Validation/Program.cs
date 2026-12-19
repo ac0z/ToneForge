@@ -413,6 +413,7 @@ internal static class Program
         Check(root is not null &&
             root.ActualWidth > 900 && root.ActualHeight > 600,
             "Phase 5 WPF window constructs and lays out with a simulated view model");
+        await PresetComparisonChecks.RunAsync(vm, simulator, previewWindow, presetDirectory, Check);
         var audioSelector = (System.Windows.Controls.ComboBox)previewWindow.FindName("AudioCaptureEndpointSelector")!;
         var audioStart = (System.Windows.Controls.Button)previewWindow.FindName("AudioRecordStartButton")!;
         Check(audioSelector is not null && audioSelector.SelectedItem is null &&

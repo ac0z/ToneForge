@@ -221,17 +221,7 @@ public sealed class ToneForgePresetStore
                 CommentHandling = JsonCommentHandling.Disallow,
                 MaxDepth = 32
             });
-            if (document.RootElement.ValueKind != JsonValueKind.Object)
-                throw new InvalidDataException("Preset JSON nesne olmalı: " + path);
-            RejectDuplicateProperties(document.RootElement);
-            var seen = new HashSet<string>(StringComparer.Ordinal);
-            foreach (JsonProperty property in document.RootElement.EnumerateObject())
-                seen.Add(property.Name);
-            if (!RequiredFields.SetEquals(seen))
-                throw new InvalidDataException("Preset şeması eksik veya beklenmeyen alan içeriyor: " + path);
-            ToneForgePreset preset = JsonSerializer.Deserialize<ToneForgePreset>(json, JsonOptions)
-                ?? throw new InvalidDataException("Boş preset JSON: " + path);
-            Validate(preset);
+            ToneForgePreset preset = ParseDocument(document.RootElement);
             if (preset.Id != expectedId)
                 throw new InvalidDataException("Preset dosya adı ve içerik kimliği uyuşmuyor: " + path);
             return preset;
@@ -240,6 +230,21 @@ public sealed class ToneForgePresetStore
         {
             throw new InvalidDataException("Geçersiz preset JSON: " + path, ex);
         }
+    }
+
+    // Standalone comparisons share the library schema without importing a file.
+    // Library access additionally checks the file name against the stored ID.
+    public static ToneForgePreset ParseDocument(JsonElement root)
+    {
+        if (root.ValueKind != JsonValueKind.Object)
+            throw new InvalidDataException("Preset JSON nesne olmalı.");
+        RejectDuplicateProperties(root);
+        if (!RequiredFields.SetEquals(root.EnumerateObject().Select(p => p.Name)))
+            throw new InvalidDataException("Preset şeması eksik veya beklenmeyen alan içeriyor.");
+        ToneForgePreset preset = root.Deserialize<ToneForgePreset>(JsonOptions)
+            ?? throw new InvalidDataException("Boş preset JSON.");
+        Validate(preset);
+        return preset;
     }
 
     private static void RejectDuplicateProperties(JsonElement element)

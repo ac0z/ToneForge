@@ -18,6 +18,7 @@ public static class Program
 
     public static async Task Main()
     {
+        SnapshotComparisonValidation.Run(Check);
         var knowledge = ParameterCatalog.Knowledge;
         Check(knowledge.Count >= 52 && knowledge.Select(p => p.Key).Distinct().Count() ==
             knowledge.Count, "research catalog has unique keys and broad categories");

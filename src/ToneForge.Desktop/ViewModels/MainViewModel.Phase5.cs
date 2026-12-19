@@ -20,6 +20,7 @@ public sealed partial class MainViewModel
     private string presetLibraryWarning = "";
 
     public ObservableCollection<ToneForgePresetSummary> Presets { get; } = new();
+    public PresetComparisonViewModel PresetComparison { get; private set; } = null!;
     public ObservableCollection<PresetValueRow> PresetValues { get; } = new();
     public AsyncCommand NewPresetCommand { get; private set; } = null!;
     public AsyncCommand SavePresetCommand { get; private set; } = null!;
@@ -98,6 +99,7 @@ public sealed partial class MainViewModel
 
     private void InitializePhase5()
     {
+        PresetComparison = new PresetComparisonViewModel(presetStore);
         NewPresetCommand = new AsyncCommand(() =>
         {
             editingPreset = CreatePresetDraft();
@@ -192,6 +194,7 @@ public sealed partial class MainViewModel
         {
             Guid? previous = selectId ?? SelectedPreset?.Id;
             ToneForgePresetLibraryView library = presetStore.ListAvailable();
+            PresetComparison.SetLibrary(library);
             Presets.Clear();
             foreach (ToneForgePresetSummary item in library.Presets) Presets.Add(item);
             SelectedPreset = Presets.FirstOrDefault(item => item.Id == previous)
@@ -203,6 +206,7 @@ public sealed partial class MainViewModel
         }
         catch (Exception ex)
         {
+            PresetComparison.ShowError(ex);
             PresetStatus = "Yerel preset kütüphanesi açılamadı: " + ex.Message;
         }
     }

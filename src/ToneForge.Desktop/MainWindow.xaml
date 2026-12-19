@@ -1183,6 +1183,142 @@
                     </Border>
                 </Grid>
 
+                <Border x:Name="PresetComparisonCard" Style="{StaticResource Card}" Margin="0,0,0,16"
+                        DataContext="{Binding PresetComparison}">
+                    <Border.Resources>
+                        <Style x:Key="PresetPicker" TargetType="ComboBox">
+                            <Setter Property="ItemsSource" Value="{Binding Choices}" />
+                            <Setter Property="IsSynchronizedWithCurrentItem" Value="False" />
+                            <Setter Property="TextSearch.TextPath" Value="Name" />
+                            <Setter Property="Foreground" Value="#152B3A" />
+                            <Setter Property="Background" Value="#E0EBF3" />
+                            <Setter Property="Padding" Value="9,5" />
+                            <Setter Property="ItemTemplate">
+                                <Setter.Value>
+                                    <DataTemplate>
+                                        <StackPanel ToolTip="{Binding Id}">
+                                            <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" />
+                                            <TextBlock FontSize="11" TextTrimming="CharacterEllipsis">
+                                                <Run Text="{Binding AmplifierModel, Mode=OneWay}" />
+                                                <Run Text=" · " />
+                                                <Run Text="{Binding UpdatedAtUtc, Mode=OneWay, StringFormat={}{0:dd.MM.yyyy HH:mm:ss} UTC}" />
+                                            </TextBlock>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </Setter.Value>
+                            </Setter>
+                        </Style>
+                    </Border.Resources>
+                    <StackPanel>
+                        <DockPanel>
+                            <Button Content="Listeyi yenile" Command="{Binding RefreshCommand}" DockPanel.Dock="Right"
+                                    AutomationProperties.Name="Karşılaştırma listesini yenile"
+                                    Style="{StaticResource ActionButton}" Margin="12,0,0,0" />
+                            <StackPanel>
+                                <TextBlock Text="A / B   ·   SALT OKUNUR" Style="{StaticResource Eyebrow}" />
+                                <TextBlock Text="Preset karşılaştırması" Style="{StaticResource SectionTitle}" Margin="0,3,0,0" />
+                            </StackPanel>
+                        </DockPanel>
+                        <TextBlock Text="Kayıtlı amfi, EQ ve diğer ham parametreleri karşılaştırın. Efekt zinciri ve kaydedilmemiş düzenlemeler kapsam dışıdır. Taslak ve amfi ayarları değişmez."
+                                   Style="{StaticResource Muted}" Margin="0,7,0,13" />
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel Margin="0,0,12,0">
+                                <TextBlock Text="A  ·  REFERANS" Style="{StaticResource Eyebrow}" Margin="0,0,0,5" />
+                                <ComboBox x:Name="PresetPickerA" Style="{StaticResource PresetPicker}"
+                                          AutomationProperties.Name="A, referans preset"
+                                          SelectedItem="{Binding Left, Mode=TwoWay}" MinHeight="44" />
+                            </StackPanel>
+                            <StackPanel Grid.Column="1" Margin="0,0,12,0">
+                                <TextBlock Text="B  ·  KARŞILAŞTIRILAN" Style="{StaticResource Eyebrow}" Margin="0,0,0,5" />
+                                <ComboBox x:Name="PresetPickerB" Style="{StaticResource PresetPicker}"
+                                          AutomationProperties.Name="B, karşılaştırılacak preset"
+                                          SelectedItem="{Binding Right, Mode=TwoWay}" MinHeight="44" />
+                            </StackPanel>
+                            <Button x:Name="ComparePresetsButton" Grid.Column="2" Content="Karşılaştır"
+                                    Command="{Binding CompareCommand}" Style="{StaticResource PrimaryButton}"
+                                    VerticalAlignment="Bottom" MinHeight="44" Margin="0" />
+                        </Grid>
+                        <DockPanel Margin="0,14,0,0">
+                            <CheckBox x:Name="PresetDifferencesOnly" Content="Yalnızca farklar" Foreground="#E8EDF5"
+                                      DockPanel.Dock="Right" Margin="12,0,0,0" IsEnabled="{Binding HasResult}"
+                                      IsChecked="{Binding DifferencesOnly, Mode=TwoWay}" />
+                            <TextBlock Text="{Binding Status}" TextWrapping="Wrap" Foreground="#9AE3CF"
+                                       AutomationProperties.LiveSetting="Polite" />
+                        </DockPanel>
+                        <TextBlock Text="{Binding LibraryWarning}" Foreground="#E7BE78" TextWrapping="Wrap" />
+                        <DataGrid x:Name="PresetComparisonTable" ItemsSource="{Binding Rows}" MaxHeight="310"
+                                  AutomationProperties.Name="A ve B ham parametre değerleri"
+                                  IsReadOnly="True" AutoGenerateColumns="False" CanUserAddRows="False"
+                                  CanUserDeleteRows="False" CanUserSortColumns="False" CanUserReorderColumns="False"
+                                  GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="{StaticResource LineBrush}"
+                                  HeadersVisibility="Column" Foreground="#E8EDF5" Background="{StaticResource InnerBrush}"
+                                  RowBackground="{StaticResource InnerBrush}" AlternatingRowBackground="#152638"
+                                  BorderBrush="{StaticResource LineBrush}" BorderThickness="1" Margin="0,12,0,0">
+                            <DataGrid.Style>
+                                <Style TargetType="DataGrid">
+                                    <Style.Triggers>
+                                        <Trigger Property="HasItems" Value="False">
+                                            <Setter Property="Visibility" Value="Collapsed" />
+                                        </Trigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </DataGrid.Style>
+                            <DataGrid.Resources>
+                                <Style TargetType="DataGridColumnHeader">
+                                    <Setter Property="Background" Value="#23364B" />
+                                    <Setter Property="Foreground" Value="#CEDFEF" />
+                                    <Setter Property="FontWeight" Value="SemiBold" />
+                                    <Setter Property="Padding" Value="10,7" />
+                                </Style>
+                                <Style x:Key="RawValue" TargetType="TextBlock">
+                                    <Setter Property="FontFamily" Value="Consolas" />
+                                    <Setter Property="Margin" Value="10,7" />
+                                </Style>
+                            </DataGrid.Resources>
+                            <DataGrid.Columns>
+                                <DataGridTemplateColumn Header="Parametre" Width="*">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <StackPanel Margin="10,6">
+                                                <TextBlock Text="{Binding Name}" FontWeight="SemiBold"
+                                                           TextWrapping="Wrap" ToolTip="{Binding Difference.Key}" />
+                                                <TextBlock Text="{Binding Difference.Error}" TextWrapping="Wrap"
+                                                           FontSize="12" Foreground="#F3C986" />
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTextColumn Header="A" Binding="{Binding A}" Width="115" ElementStyle="{StaticResource RawValue}" />
+                                <DataGridTextColumn Header="B" Binding="{Binding B}" Width="115" ElementStyle="{StaticResource RawValue}" />
+                                <DataGridTextColumn Header="A → B" Binding="{Binding Status}" Width="180">
+                                    <DataGridTextColumn.ElementStyle>
+                                        <Style TargetType="TextBlock">
+                                            <Setter Property="Margin" Value="10,6" />
+                                            <Setter Property="FontWeight" Value="SemiBold" />
+                                            <Setter Property="Foreground" Value="#86E2C9" />
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding Difference.Change}" Value="Unchanged">
+                                                    <Setter Property="Foreground" Value="#B7C8D8" />
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding Difference.Change}" Value="Invalid">
+                                                    <Setter Property="Foreground" Value="#F3C986" />
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </DataGridTextColumn.ElementStyle>
+                                </DataGridTextColumn>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                        <TextBlock Text="—  Sayısal değer yok. Sıfır, kaydedilmiş bir değerdir. Parantez içindeki fark B − A olarak hesaplanır."
+                                   Style="{StaticResource Muted}" FontSize="12" Margin="0,8,0,0" />
+                    </StackPanel>
+                </Border>
+
                 <Border Style="{StaticResource Card}">
                     <StackPanel>
                         <Grid Margin="0,0,0,13">
