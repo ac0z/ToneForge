@@ -21,6 +21,8 @@
     <Project Path="src/ToneForge.Effects.Validation/ToneForge.Effects.Validation.csproj" />
     <Project Path="src/ToneForge.Presets.Validation/ToneForge.Presets.Validation.csproj" />
     <Project Path="src/ToneForge.ToneDoctor/ToneForge.ToneDoctor.csproj" />
+    <Project Path="src/ToneForge.Replay.Validation/ToneForge.Replay.Validation.csproj" />
+    <Project Path="src/ToneForge.Replay/ToneForge.Replay.csproj" />
     <Project Path="src/ToneForge.ToneDoctor.Validation/ToneForge.ToneDoctor.Validation.csproj" />
     <Project Path="src/ToneForge.PassiveReadProbe/ToneForge.PassiveReadProbe.csproj" />
     <Project Path="src/ToneForge.PassiveReadProbe.Validation/ToneForge.PassiveReadProbe.Validation.csproj" />

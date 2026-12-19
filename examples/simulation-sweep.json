@@ -1,0 +1,589 @@
+{
+  "StartedAtUtc": "2026-12-19T10:30:37.7363649+00:00",
+  "FinishedAtUtc": "2026-12-19T10:30:37.7483031+00:00",
+  "Mode": "simulation-sweep",
+  "ModelLabelConfirmedByOperator": false,
+  "ModelCaveat": "Firmware s\u00FCr\u00FCm\u00FC bilinmiyor; USB kimli\u011Fi KATANA-50 alt modelini tek ba\u015F\u0131na kan\u0131tlamaz.",
+  "Succeeded": true,
+  "FailedKey": null,
+  "Error": null,
+  "Entries": [
+    {
+      "Stage": "sentinel-before",
+      "Key": "AmpType",
+      "AddressHex": "00 00 04 20",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 20 00 00 00 01 5B F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 20 04 58 F7"
+    },
+    {
+      "Stage": "sentinel-before",
+      "Key": "PanelGain",
+      "AddressHex": "00 00 04 21",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 21 00 00 00 01 5A F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 21 04 57 F7"
+    },
+    {
+      "Stage": "sentinel-before",
+      "Key": "SignalChainPattern",
+      "AddressHex": "60 00 12 00",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 12 00 00 00 00 01 0D F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 12 00 04 0A F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "TemporaryGain",
+      "AddressHex": "60 00 00 52",
+      "DataLength": 1,
+      "Value": 95,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 00 52 00 00 00 01 4D F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 00 52 5F 6F F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "Volume",
+      "AddressHex": "00 00 04 22",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 22 00 00 00 01 59 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 22 04 56 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "Bass",
+      "AddressHex": "00 00 04 23",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 23 00 00 00 01 58 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 23 04 55 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "Middle",
+      "AddressHex": "00 00 04 24",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 24 00 00 00 01 57 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 24 04 54 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "Treble",
+      "AddressHex": "00 00 04 25",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 25 00 00 00 01 56 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 25 04 53 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "Presence",
+      "AddressHex": "00 00 04 26",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 26 00 00 00 01 55 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 26 04 52 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "BoosterMod",
+      "AddressHex": "00 00 04 27",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 27 00 00 00 01 54 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 27 04 51 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "DelayFx",
+      "AddressHex": "00 00 04 28",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 28 00 00 00 01 53 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 28 04 50 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "Reverb",
+      "AddressHex": "00 00 04 29",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 29 00 00 00 01 52 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 29 04 4F F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "DelayTime",
+      "AddressHex": "60 00 05 62",
+      "DataLength": 2,
+      "Value": 342,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 05 62 00 00 00 02 37 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 05 62 02 56 61 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "DelayFeedback",
+      "AddressHex": "60 00 05 64",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 05 64 00 00 00 01 36 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 05 64 04 33 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "ReverbLevel",
+      "AddressHex": "60 00 06 18",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 06 18 00 00 00 01 01 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 06 18 04 7E F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "NoiseSuppressorOn",
+      "AddressHex": "60 00 06 63",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 06 63 00 00 00 01 36 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 06 63 04 33 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "NoiseSuppressorThreshold",
+      "AddressHex": "60 00 06 64",
+      "DataLength": 1,
+      "Value": 47,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 06 64 00 00 00 01 35 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 06 64 2F 07 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "EqLowGain",
+      "AddressHex": "60 00 01 32",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 01 32 00 00 00 01 6C F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 01 32 04 69 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "Fx1PhaserRate",
+      "AddressHex": "60 00 02 76",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 02 76 00 00 00 01 27 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 02 76 04 24 F7"
+    },
+    {
+      "Stage": "parameter",
+      "Key": "Fx1PhaserDepth",
+      "AddressHex": "60 00 02 77",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 02 77 00 00 00 01 26 F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 02 77 04 23 F7"
+    },
+    {
+      "Stage": "sentinel-after",
+      "Key": "AmpType",
+      "AddressHex": "00 00 04 20",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 20 00 00 00 01 5B F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 20 04 58 F7"
+    },
+    {
+      "Stage": "sentinel-after",
+      "Key": "PanelGain",
+      "AddressHex": "00 00 04 21",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 00 00 04 21 00 00 00 01 5A F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 00 00 04 21 04 57 F7"
+    },
+    {
+      "Stage": "sentinel-after",
+      "Key": "SignalChainPattern",
+      "AddressHex": "60 00 12 00",
+      "DataLength": 1,
+      "Value": 4,
+      "RequestHex": "F0 41 00 00 00 00 33 11 60 00 12 00 00 00 00 01 0D F7",
+      "ResponseHex": "F0 41 00 00 00 00 33 12 60 00 12 00 04 0A F7"
+    }
+  ],
+  "Audit": [
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7416297+00:00",
+      "Key": "AmpType",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 20 00 00 00 01 5B F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7469998+00:00",
+      "Key": "AmpType",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 20 04 58 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.748012+00:00",
+      "Key": "PanelGain",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 21 00 00 00 01 5A F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7480558+00:00",
+      "Key": "PanelGain",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 21 04 57 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7480616+00:00",
+      "Key": "SignalChainPattern",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 12 00 00 00 00 01 0D F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.748091+00:00",
+      "Key": "SignalChainPattern",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 12 00 04 0A F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7480927+00:00",
+      "Key": "TemporaryGain",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 00 52 00 00 00 01 4D F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7480959+00:00",
+      "Key": "TemporaryGain",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 00 52 5F 6F F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7480971+00:00",
+      "Key": "Volume",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 22 00 00 00 01 59 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481041+00:00",
+      "Key": "Volume",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 22 04 56 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481058+00:00",
+      "Key": "Bass",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 23 00 00 00 01 58 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481093+00:00",
+      "Key": "Bass",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 23 04 55 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481106+00:00",
+      "Key": "Middle",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 24 00 00 00 01 57 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481142+00:00",
+      "Key": "Middle",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 24 04 54 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481152+00:00",
+      "Key": "Treble",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 25 00 00 00 01 56 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481228+00:00",
+      "Key": "Treble",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 25 04 53 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481241+00:00",
+      "Key": "Presence",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 26 00 00 00 01 55 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481284+00:00",
+      "Key": "Presence",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 26 04 52 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481297+00:00",
+      "Key": "BoosterMod",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 27 00 00 00 01 54 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481382+00:00",
+      "Key": "BoosterMod",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 27 04 51 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481394+00:00",
+      "Key": "DelayFx",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 28 00 00 00 01 53 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481441+00:00",
+      "Key": "DelayFx",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 28 04 50 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481452+00:00",
+      "Key": "Reverb",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 29 00 00 00 01 52 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481521+00:00",
+      "Key": "Reverb",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 29 04 4F F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481533+00:00",
+      "Key": "DelayTime",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 05 62 00 00 00 02 37 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481594+00:00",
+      "Key": "DelayTime",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 05 62 02 56 61 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481607+00:00",
+      "Key": "DelayFeedback",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 05 64 00 00 00 01 36 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481743+00:00",
+      "Key": "DelayFeedback",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 05 64 04 33 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481756+00:00",
+      "Key": "ReverbLevel",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 06 18 00 00 00 01 01 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481821+00:00",
+      "Key": "ReverbLevel",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 06 18 04 7E F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481833+00:00",
+      "Key": "NoiseSuppressorOn",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 06 63 00 00 00 01 36 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481927+00:00",
+      "Key": "NoiseSuppressorOn",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 06 63 04 33 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7481939+00:00",
+      "Key": "NoiseSuppressorThreshold",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 06 64 00 00 00 01 35 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.748201+00:00",
+      "Key": "NoiseSuppressorThreshold",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 06 64 2F 07 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482024+00:00",
+      "Key": "EqLowGain",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 01 32 00 00 00 01 6C F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482176+00:00",
+      "Key": "EqLowGain",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 01 32 04 69 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482189+00:00",
+      "Key": "Fx1PhaserRate",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 02 76 00 00 00 01 27 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482295+00:00",
+      "Key": "Fx1PhaserRate",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 02 76 04 24 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482307+00:00",
+      "Key": "Fx1PhaserDepth",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 02 77 00 00 00 01 26 F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482389+00:00",
+      "Key": "Fx1PhaserDepth",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 02 77 04 23 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482401+00:00",
+      "Key": "AmpType",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 20 00 00 00 01 5B F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.748242+00:00",
+      "Key": "AmpType",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 20 04 58 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482505+00:00",
+      "Key": "PanelGain",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 00 00 04 21 00 00 00 01 5A F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482529+00:00",
+      "Key": "PanelGain",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 00 00 04 21 04 57 F7",
+      "Outcome": "MATCHED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482542+00:00",
+      "Key": "SignalChainPattern",
+      "Attempt": 1,
+      "Direction": "TX",
+      "Hex": "F0 41 00 00 00 00 33 11 60 00 12 00 00 00 00 01 0D F7",
+      "Outcome": "RQ1 PLANNED"
+    },
+    {
+      "TimeUtc": "2026-12-19T10:30:37.7482627+00:00",
+      "Key": "SignalChainPattern",
+      "Attempt": 1,
+      "Direction": "RX",
+      "Hex": "F0 41 00 00 00 00 33 12 60 00 12 00 04 0A F7",
+      "Outcome": "MATCHED"
+    }
+  ]
+}
