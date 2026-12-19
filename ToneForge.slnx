@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ToneForge.AppCore/ToneForge.AppCore.csproj" />
+    <Project Path="src/ToneForge.Audio/ToneForge.Audio.csproj" />
+    <Project Path="src/ToneForge.Audio.Validation/ToneForge.Audio.Validation.csproj" />
+    <Project Path="src/ToneForge.Audio.BridgeValidation/ToneForge.Audio.BridgeValidation.csproj" />
+    <Project Path="src/ToneForge.FullDuplex.Validation/ToneForge.FullDuplex.Validation.csproj" />
+    <Project Path="src/ToneForge.RenderPump.Validation/ToneForge.RenderPump.Validation.csproj" />
+    <Project Path="src/ToneForge.LiveSafety.Validation/ToneForge.LiveSafety.Validation.csproj" />
+    <Project Path="src/ToneForge.Desktop.Validation/ToneForge.Desktop.Validation.csproj" />
+    <Project Path="src/ToneForge.Desktop/ToneForge.Desktop.csproj" />
+    <Project Path="src/ToneForge.HardwareProbe/ToneForge.HardwareProbe.csproj" />
+    <Project Path="src/ToneForge.HardwareReadProbe/ToneForge.HardwareReadProbe.csproj" />
+    <Project Path="src/ToneForge.Ns1Experiment/ToneForge.Ns1Experiment.csproj" />
+    <Project Path="src/ToneForge.Ns1.Validation/ToneForge.Ns1.Validation.csproj" />
+    <Project Path="src/ToneForge.Offline.Validation/ToneForge.Offline.Validation.csproj" />
+    <Project Path="src/ToneForge.Offline/ToneForge.Offline.csproj" />
+    <Project Path="src/ToneForge.ParameterEngine.Validation/ToneForge.ParameterEngine.Validation.csproj" />
+    <Project Path="src/ToneForge.Dsp.Validation/ToneForge.Dsp.Validation.csproj" />
+    <Project Path="src/ToneForge.Dsp/ToneForge.Dsp.csproj" />
+    <Project Path="src/ToneForge.Effects.Validation/ToneForge.Effects.Validation.csproj" />
+    <Project Path="src/ToneForge.Presets.Validation/ToneForge.Presets.Validation.csproj" />
+    <Project Path="src/ToneForge.ToneDoctor/ToneForge.ToneDoctor.csproj" />
+    <Project Path="src/ToneForge.ToneDoctor.Validation/ToneForge.ToneDoctor.Validation.csproj" />
+    <Project Path="src/ToneForge.PassiveReadProbe/ToneForge.PassiveReadProbe.csproj" />
+    <Project Path="src/ToneForge.PassiveReadProbe.Validation/ToneForge.PassiveReadProbe.Validation.csproj" />
+  </Folder>
+  <Folder Name="/src/ToneForge.AppCore/" />
+  <Folder Name="/src/ToneForge.AppCore/Validation/">
+    <Project Path="src/ToneForge.AppCore/Validation/ToneForge.AppCore.Validation.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <!-- Linked Phase 2 sources predate nullable annotations; AppCore files opt in individually. -->
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>ToneForge.ParameterEngine.Validation</_Parameter1>
+    </AssemblyAttribute>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>ToneForge.HardwareReadProbe</_Parameter1>
+    </AssemblyAttribute>
+    <Compile Remove="Validation/**/*.cs" />
+    <Compile Include="../ToneForge.Protocol/RolandSysEx.cs" Link="Phase2/RolandSysEx.cs" />
+    <Compile Include="../ToneForge.Gain/GainController.cs" Link="Phase2/GainController.cs" />
+    <Compile Include="../ToneForge.Gain/SimulatedGainTransport.cs" Link="Phase2/SimulatedGainTransport.cs" />
+    <Compile Include="../ToneForge.Ns1/Ns1ThresholdController.cs" Link="Phase4_5/Ns1ThresholdController.cs" />
+    <Compile Include="../ToneForge.Ns1/SimulatedNs1Transport.cs" Link="Phase4_5/SimulatedNs1Transport.cs" />
+    <Compile Include="../ToneForge.Ns1/FileNs1ThresholdJournal.cs" Link="Phase4_5/FileNs1ThresholdJournal.cs" />
+    <Compile Include="../../tools/ToneForgeMidiIdentity.cs" Link="Phase2/ToneForgeMidiIdentity.cs" />
+    <Compile Include="../../tools/ToneForgeMidiRead.cs" Link="Phase2/ToneForgeMidiRead.cs" />
+    <Compile Include="../../tools/ToneForgeMidiGainTransport.cs" Link="Phase2/ToneForgeMidiGainTransport.cs" />
+    <Compile Include="../../tools/ToneForgeMidiNs1Transport.cs" Link="Phase4_5/ToneForgeMidiNs1Transport.cs" />
+  </ItemGroup>
+</Project>

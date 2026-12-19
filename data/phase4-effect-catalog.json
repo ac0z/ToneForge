@@ -1,0 +1,2630 @@
+{
+  "schemaVersion": 1,
+  "limitations": [
+    "Representative controls only. Firmware support, ranges and active effects are unknown."
+  ],
+  "effects": [
+    {
+      "id": "fx1-2x2-chorus",
+      "name": "2x2 CHORUS",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "XOVER FREQ",
+          "sourceName": "fx1-2x2-chorus/XOVER FREQ",
+          "address": "60 00 03 39",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-ac-guitar-sim",
+      "name": "AC.GUITAR SIM",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "HIGH",
+          "sourceName": "fx1-ac-guitar-sim/HIGH",
+          "address": "60 00 10 10",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-ac-processor",
+      "name": "AC.PROCESSOR",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx1-ac-processor/TYPE",
+          "address": "60 00 02 6D",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-adv-comp",
+      "name": "ADV.COMP",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx1-adv-comp/TYPE",
+          "address": "60 00 01 63",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-auto-wah",
+      "name": "AUTO WAH",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx1-auto-wah/RATE",
+          "address": "60 00 01 57",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-auto-wah/DEPTH",
+          "address": "60 00 01 58",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-defretter",
+      "name": "DEFRETTER",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-defretter/DEPTH",
+          "address": "60 00 02 1B",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-flanger",
+      "name": "FLANGER",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx1-flanger/RATE",
+          "address": "60 00 02 7E",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-flanger/DEPTH",
+          "address": "60 00 02 7F",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-graphic-eq",
+      "name": "GRAPHIC EQ",
+      "category": "eq",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "31Hz",
+          "sourceName": "fx1-graphic-eq/31Hz",
+          "address": "60 00 01 70",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-guitar-sim",
+      "name": "GUITAR SIM",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx1-guitar-sim/TYPE",
+          "address": "60 00 02 0E",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-harmonist",
+      "name": "HARMONIST",
+      "category": "pitch",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "VOICE",
+          "sourceName": "fx1-harmonist/VOICE",
+          "address": "60 00 02 45",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-humanizer",
+      "name": "HUMANIZER",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx1-humanizer/RATE",
+          "address": "60 00 03 34",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-humanizer/DEPTH",
+          "address": "60 00 03 35",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-limiter",
+      "name": "LIMITER",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx1-limiter/TYPE",
+          "address": "60 00 01 69",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-octave",
+      "name": "OCTAVE",
+      "category": "pitch",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RANGE",
+          "sourceName": "fx1-octave/RANGE",
+          "address": "60 00 02 31",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-pan",
+      "name": "PAN",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx1-pan/RATE",
+          "address": "60 00 03 1B",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-pan/DEPTH",
+          "address": "60 00 03 1C",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-parametric-eq",
+      "name": "PARAMETRIC EQ",
+      "category": "eq",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "LOW GAIN",
+          "sourceName": "fx1-parametric-eq/LOW GAIN",
+          "address": "60 00 01 7D",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-phaser",
+      "name": "PHASER",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx1-phaser/RATE",
+          "address": "60 00 02 76",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-phaser/DEPTH",
+          "address": "60 00 02 77",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-pitch-shifter",
+      "name": "PITCH SHIFTER",
+      "category": "pitch",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "VOICE",
+          "sourceName": "fx1-pitch-shifter/VOICE",
+          "address": "60 00 02 35",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-ring-mod",
+      "name": "RING MOD",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "MODE",
+          "sourceName": "fx1-ring-mod/MODE",
+          "address": "60 00 03 2B",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-rotary",
+      "name": "ROTARY",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-rotary/DEPTH",
+          "address": "60 00 03 11",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-rotary2",
+      "name": "ROTARY2",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-rotary2/DEPTH",
+          "address": "60 00 10 1C",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-sitar-sim",
+      "name": "SITAR SIM",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-sitar-sim/DEPTH",
+          "address": "60 00 02 2B",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-slicer",
+      "name": "SLICER",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx1-slicer/RATE",
+          "address": "60 00 03 20",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-slow-gear",
+      "name": "SLOW GEAR",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "SENS",
+          "sourceName": "fx1-slow-gear/SENS",
+          "address": "60 00 02 14",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-sound-hold",
+      "name": "SOUND HOLD",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "HOLD",
+          "sourceName": "fx1-sound-hold/HOLD",
+          "address": "60 00 02 69",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-sub-delay",
+      "name": "SUB DELAY",
+      "category": "delay",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx1-sub-delay/TYPE",
+          "address": "60 00 03 43",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-sub-od-ds",
+      "name": "SUB OD/DS",
+      "category": "booster",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx1-sub-od-ds/TYPE",
+          "address": "60 00 01 42",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-sub-wah",
+      "name": "SUB WAH",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx1-sub-wah/TYPE",
+          "address": "60 00 01 5C",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-t-wah",
+      "name": "T.WAH",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "MODE",
+          "sourceName": "fx1-t-wah/MODE",
+          "address": "60 00 01 4C",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-tone-modify",
+      "name": "TONE MODIFY",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx1-tone-modify/TYPE",
+          "address": "60 00 02 08",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-tremolo",
+      "name": "TREMOLO",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx1-tremolo/RATE",
+          "address": "60 00 03 08",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-tremolo/DEPTH",
+          "address": "60 00 03 09",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-uni-v",
+      "name": "UNI-V",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx1-uni-v/RATE",
+          "address": "60 00 03 14",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-uni-v/DEPTH",
+          "address": "60 00 03 15",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-vibrato",
+      "name": "VIBRATO",
+      "category": "modulation",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx1-vibrato/RATE",
+          "address": "60 00 03 25",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx1-vibrato/DEPTH",
+          "address": "60 00 03 26",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx1-wave-synth",
+      "name": "WAVE SYNTH",
+      "category": "dynamics-filter",
+      "slot": "FX1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 01 41",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "WAVE",
+          "sourceName": "fx1-wave-synth/WAVE",
+          "address": "60 00 02 20",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-2x2-chorus",
+      "name": "2x2 CHORUS",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "XOVER FREQ",
+          "sourceName": "fx2-2x2-chorus/XOVER FREQ",
+          "address": "60 00 05 45",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-ac-guitar-sim",
+      "name": "AC.GUITAR SIM",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "HIGH",
+          "sourceName": "fx2-ac-guitar-sim/HIGH",
+          "address": "60 00 10 1F",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-ac-processor",
+      "name": "AC.PROCESSOR",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx2-ac-processor/TYPE",
+          "address": "60 00 04 79",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-adv-comp",
+      "name": "ADV.COMP",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx2-adv-comp/TYPE",
+          "address": "60 00 03 6F",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-auto-wah",
+      "name": "AUTO WAH",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx2-auto-wah/RATE",
+          "address": "60 00 03 63",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-auto-wah/DEPTH",
+          "address": "60 00 03 64",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-defretter",
+      "name": "DEFRETTER",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-defretter/DEPTH",
+          "address": "60 00 04 27",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-flanger",
+      "name": "FLANGER",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx2-flanger/RATE",
+          "address": "60 00 05 0A",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-flanger/DEPTH",
+          "address": "60 00 05 0B",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-graphic-eq",
+      "name": "GRAPHIC EQ",
+      "category": "eq",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "31Hz",
+          "sourceName": "fx2-graphic-eq/31Hz",
+          "address": "60 00 03 7C",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-guitar-sim",
+      "name": "GUITAR SIM",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx2-guitar-sim/TYPE",
+          "address": "60 00 04 1A",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-harmonist",
+      "name": "HARMONIST",
+      "category": "pitch",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "VOICE",
+          "sourceName": "fx2-harmonist/VOICE",
+          "address": "60 00 04 51",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-humanizer",
+      "name": "HUMANIZER",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx2-humanizer/RATE",
+          "address": "60 00 05 40",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-humanizer/DEPTH",
+          "address": "60 00 05 41",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-limiter",
+      "name": "LIMITER",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx2-limiter/TYPE",
+          "address": "60 00 03 75",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-octave",
+      "name": "OCTAVE",
+      "category": "pitch",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RANGE",
+          "sourceName": "fx2-octave/RANGE",
+          "address": "60 00 04 3D",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-pan",
+      "name": "PAN",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx2-pan/RATE",
+          "address": "60 00 05 27",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-pan/DEPTH",
+          "address": "60 00 05 28",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-parametric-eq",
+      "name": "PARAMETRIC EQ",
+      "category": "eq",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "LOW GAIN",
+          "sourceName": "fx2-parametric-eq/LOW GAIN",
+          "address": "60 00 04 09",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-phaser",
+      "name": "PHASER",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx2-phaser/RATE",
+          "address": "60 00 05 02",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-phaser/DEPTH",
+          "address": "60 00 05 03",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-pitch-shifter",
+      "name": "PITCH SHIFTER",
+      "category": "pitch",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "VOICE",
+          "sourceName": "fx2-pitch-shifter/VOICE",
+          "address": "60 00 04 41",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-ring-mod",
+      "name": "RING MOD",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "MODE",
+          "sourceName": "fx2-ring-mod/MODE",
+          "address": "60 00 05 37",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-rotary",
+      "name": "ROTARY",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-rotary/DEPTH",
+          "address": "60 00 05 1D",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-rotary2",
+      "name": "ROTARY2",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-rotary2/DEPTH",
+          "address": "60 00 10 2B",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-sitar-sim",
+      "name": "SITAR SIM",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-sitar-sim/DEPTH",
+          "address": "60 00 04 37",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-slicer",
+      "name": "SLICER",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx2-slicer/RATE",
+          "address": "60 00 05 2C",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-slow-gear",
+      "name": "SLOW GEAR",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "SENS",
+          "sourceName": "fx2-slow-gear/SENS",
+          "address": "60 00 04 20",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-sound-hold",
+      "name": "SOUND HOLD",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "HOLD",
+          "sourceName": "fx2-sound-hold/HOLD",
+          "address": "60 00 04 75",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-sub-delay",
+      "name": "SUB DELAY",
+      "category": "delay",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx2-sub-delay/TYPE",
+          "address": "60 00 05 4F",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-sub-od-ds",
+      "name": "SUB OD/DS",
+      "category": "booster",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx2-sub-od-ds/TYPE",
+          "address": "60 00 03 4E",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-sub-wah",
+      "name": "SUB WAH",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx2-sub-wah/TYPE",
+          "address": "60 00 03 68",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-t-wah",
+      "name": "T.WAH",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "MODE",
+          "sourceName": "fx2-t-wah/MODE",
+          "address": "60 00 03 58",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-tone-modify",
+      "name": "TONE MODIFY",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "TYPE",
+          "sourceName": "fx2-tone-modify/TYPE",
+          "address": "60 00 04 14",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-tremolo",
+      "name": "TREMOLO",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx2-tremolo/RATE",
+          "address": "60 00 05 14",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-tremolo/DEPTH",
+          "address": "60 00 05 15",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-uni-v",
+      "name": "UNI-V",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx2-uni-v/RATE",
+          "address": "60 00 05 20",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-uni-v/DEPTH",
+          "address": "60 00 05 21",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-vibrato",
+      "name": "VIBRATO",
+      "category": "modulation",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "RATE",
+          "sourceName": "fx2-vibrato/RATE",
+          "address": "60 00 05 31",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DEPTH",
+          "sourceName": "fx2-vibrato/DEPTH",
+          "address": "60 00 05 32",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "fx2-wave-synth",
+      "name": "WAVE SYNTH",
+      "category": "dynamics-filter",
+      "slot": "FX2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": {
+        "address": "60 00 03 4D",
+        "length": 1,
+        "valueRange": null,
+        "writeAllowed": false
+      },
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "WAVE",
+          "sourceName": "fx2-wave-synth/WAVE",
+          "address": "60 00 04 2C",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "od-ds",
+      "name": "OD/DS",
+      "category": "booster",
+      "slot": "OD/DS",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": null,
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "OD/DS: DRIVE",
+          "sourceName": "od-ds/OD/DS: DRIVE",
+          "address": "60 00 00 32",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "OD/DS: TONE",
+          "sourceName": "od-ds/OD/DS: TONE",
+          "address": "60 00 00 34",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "CHORUS",
+      "category": "modulation",
+      "slot": "CHORUS",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": null,
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "CHORUS: RATE",
+          "sourceName": "chorus/CHORUS: RATE",
+          "address": "60 00 06 02",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "CHORUS: DEPTH",
+          "sourceName": "chorus/CHORUS: DEPTH",
+          "address": "60 00 06 03",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "delay",
+      "name": "DELAY",
+      "category": "delay",
+      "slot": "DELAY",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": null,
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "DELAY: DELAY TIME",
+          "sourceName": "delay/DELAY: DELAY TIME",
+          "address": "60 00 05 62",
+          "length": 2,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "DELAY: F.BACK",
+          "sourceName": "delay/DELAY: F.BACK",
+          "address": "60 00 05 64",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "delay2",
+      "name": "DELAY2",
+      "category": "delay",
+      "slot": "DELAY2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": null,
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "DELAY2: DELAY TIME",
+          "sourceName": "delay2/DELAY2: DELAY TIME",
+          "address": "60 00 10 50",
+          "length": 2,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "reverb",
+      "name": "REVERB",
+      "category": "reverb",
+      "slot": "REVERB",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": null,
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "REVERB: PRE DELAY",
+          "sourceName": "reverb/REVERB: PRE DELAY",
+          "address": "60 00 06 13",
+          "length": 2,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "REVERB: EFFECT LEVEL",
+          "sourceName": "reverb/REVERB: EFFECT LEVEL",
+          "address": "60 00 06 18",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "ns1",
+      "name": "NS1",
+      "category": "dynamics-filter",
+      "slot": "NS1",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": null,
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "NS1: ON/OFF",
+          "sourceName": "ns1/NS1: ON/OFF",
+          "address": "60 00 06 63",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "NS1: THRESHOLD",
+          "sourceName": "ns1/NS1: THRESHOLD",
+          "address": "60 00 06 64",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        },
+        {
+          "name": "NS1: RELEASE",
+          "sourceName": "ns1/NS1: RELEASE",
+          "address": "60 00 06 65",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "ns2",
+      "name": "NS2",
+      "category": "dynamics-filter",
+      "slot": "NS2",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": null,
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "NS2: ON/OFF",
+          "sourceName": "ns2/NS2: ON/OFF",
+          "address": "60 00 06 68",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    },
+    {
+      "id": "pedal-fx",
+      "name": "PEDAL FX",
+      "category": "dynamics-filter",
+      "slot": "PEDAL FX",
+      "executionEnvironment": "hardware-candidate",
+      "verificationStatus": "statik-aday",
+      "hardwareSupport": "bilinmiyor",
+      "activeState": "bilinmiyor",
+      "selectionCode": null,
+      "selector": null,
+      "writeAllowed": false,
+      "evidence": [
+        "ToneForge reference subset. See docs/PARAMETER_MAP.md."
+      ],
+      "parameters": [
+        {
+          "name": "PEDAL FX: ON/OFF",
+          "sourceName": "pedal-fx/PEDAL FX: ON/OFF",
+          "address": "60 00 06 20",
+          "length": 1,
+          "valueRange": null,
+          "rangeStatus": "bilinmiyor",
+          "writeAllowed": false,
+          "passiveSamples": []
+        }
+      ]
+    }
+  ]
+}

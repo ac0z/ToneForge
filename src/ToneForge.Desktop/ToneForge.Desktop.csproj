@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ToneForge.Desktop</AssemblyName>
+    <RootNamespace>ToneForge.Desktop</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="ToneForge.Desktop.Validation" />
+    <ProjectReference Include="..\ToneForge.AppCore\ToneForge.AppCore.csproj" />
+    <ProjectReference Include="..\ToneForge.Audio\ToneForge.Audio.csproj" />
+    <ProjectReference Include="..\ToneForge.Dsp\ToneForge.Dsp.csproj" />
+    <ProjectReference Include="..\ToneForge.Offline\ToneForge.Offline.csproj" />
+    <ProjectReference Include="..\ToneForge.ToneDoctor\ToneForge.ToneDoctor.csproj" />
+    <EmbeddedResource Include="..\..\data\phase4-effect-catalog.json"
+                      LogicalName="ToneForge.Desktop.Data.Phase4EffectCatalog.json" />
+  </ItemGroup>
+</Project>
