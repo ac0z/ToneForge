@@ -1,7 +1,7 @@
 # ToneForge
 
 [![Windows verification](https://github.com/ac0z/ToneForge/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ac0z/ToneForge/actions/workflows/verify.yml)
-[Replay a session](docs/replay.md) · [Parameter map](docs/PARAMETER_MAP.md) · [Open work](https://github.com/ac0z/ToneForge/issues)
+[Compare presets](docs/comparison.md) · [Replay a session](docs/replay.md) · [Parameter map](docs/PARAMETER_MAP.md) · [Open work](https://github.com/ac0z/ToneForge/issues)
 
 ToneForge is a C# workbench for exploring a BOSS KATANA-50 and testing guitar effects offline. It started with a question about my amp. When the panel and the temporary patch report different gain values, which one am I actually looking at?
 
@@ -27,6 +27,14 @@ Replay passed: 23 reads, 20 parameters, 3 stable sentinels, 46 audit records.
 
 **Find a regression.** One response encodes a delay time of 342 in two seven-bit bytes. Dropping the high byte produces 86, a plausible value that can slip past a range check. [Change one field in a copy](docs/replay.md#reproduce-a-decoding-regression) to see the replay command flag the exact read and stop.
 
+**Compare two tones.** Both example presets have panel gain 42. Their temporary gain changes from 38 to 74. Delay feedback is zero in the first preset and absent in the second. The [comparison guide](docs/comparison.md) covers the desktop view, JSON output and a standalone HTML report.
+
+```powershell
+dotnet run --project src/ToneForge.Compare -c Release -- examples/rhythm.json examples/lead.json
+```
+
+**Investigate a timeout.** Try the [interrupted session](docs/replay.md#replay-an-interruption). A reply arrives after its request expires and the next attempt is already waiting on the same address. The synthetic trace shows which reply the simulator discarded and why.
+
 **Measure a delay.** This example also runs independently on .NET 10 without WPF. It compares each sample against a reference and checks that changing the block size from 257 to 480 frames leaves the result unchanged.
 
 ```powershell
@@ -49,6 +57,8 @@ Simulation is the desktop default. The only startup argument that enables device
 flowchart LR
     UI[WPF desktop] --> Session[Amplifier session]
     UI --> Presets[Local preset library]
+    Presets --> Diff[Raw parameter comparison]
+    Compare[Compare CLI] --> Diff
     Session --> Panel[Panel snapshot]
     UI -->|Selected address| Reads[Parameter read engine]
     Probe[Sweep CLI] --> Reads
@@ -68,6 +78,7 @@ flowchart LR
 | --- | --- | --- |
 | Device reads | [Registry](src/ToneForge.AppCore/UniversalParameterRegistry.cs) and [WinMM adapter](src/ToneForge.AppCore/WinMmParameterReadSessionFactory.cs) | Only allowlisted requests reach the adapter. A physical timeout blocks further reads in that process so a late response cannot satisfy a later request. |
 | Session replay | [Replay transport](src/ToneForge.Replay/SweepReplay.cs) | Rebuild each request from the current registry and pass the saved response through the same decoder used by the probe. |
+| A/B comparison | [Comparison engine](src/ToneForge.AppCore/SnapshotComparison.cs) | Normalize keys, validate widths and repeated readings, and distinguish a recorded zero from an absent field. |
 | Audio processing | [DSP chain](src/ToneForge.Dsp/DspChain.cs) and [offline renderer](src/ToneForge.Offline/OfflineDspRenderer.cs) | Process float samples in blocks. Preserve the original WAV. Available effects include a gate, compressor, overdrive, three-band EQ, delay and reverb. |
 | Presets | [Preset store](src/ToneForge.AppCore/ToneForgePresets.cs) | Hardware candidates and software effects occupy separate lanes. Restoring a draft changes local state only. |
 
@@ -79,7 +90,7 @@ Run the same build and checks as [Windows CI](.github/workflows/verify.yml) from
 ./scripts/verify.ps1
 ```
 
-The [runner](scripts/verify.ps1) builds the Release solution, runs 16 validation executables, replays a fresh simulated sweep and verifies the delay response. It returns a failing exit code if a suite exits unsuccessfully or omits its summary. The reported counts are individual assertions. Examples include [wrong-device and late MIDI replies](src/ToneForge.ParameterEngine.Validation/WinMmParameterReadValidation.cs), [replay mismatches](src/ToneForge.Replay.Validation/Program.cs) and [WAV output collisions](src/ToneForge.Offline.Validation/Program.cs).
+The [runner](scripts/verify.ps1) builds the Release solution, runs 16 validation executables, replays a fresh simulated sweep and verifies the delay response. It also [checks the command lines](scripts/check-tools.ps1) for stable comparisons, invalid input, file preservation and timeout recovery. The reported counts are individual assertions. Examples include [wrong-device and late MIDI replies](src/ToneForge.ParameterEngine.Validation/WinMmParameterReadValidation.cs), [preset comparisons](src/ToneForge.Desktop.Validation/PresetComparisonChecks.cs) and [WAV output collisions](src/ToneForge.Offline.Validation/Program.cs).
 
 ## Hardware scope
 
@@ -89,8 +100,4 @@ The desktop keeps live audio output disabled. Physical probes and narrowly scope
 
 ## Next experiments
 
-- Replay a failed sweep and identify the first missing or delayed response.
-- Compare two saved sessions by parameter, with a distinction between unavailable and changed values.
-- Measure the effect of switching sample rates on delay tails and reset behavior.
-
-Track implementation and acceptance checks in [issues](https://github.com/ac0z/ToneForge/issues).
+The [next delay experiment](https://github.com/ac0z/ToneForge/issues/3) will measure tail loss when switching sample rates and compare a reset with a short fade. The current reference covers a fixed sample rate across two block sizes.

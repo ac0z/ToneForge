@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "99b85877-d120-4b8f-b0d9-5477f8908a1a",
+  "name": "Rhythm • Clean",
+  "amplifierModel": "Simulated KATANA-50",
+  "ampTypeRaw": 4,
+  "eqRawValues": {
+    "Bass": 54,
+    "Middle": 62,
+    "Treble": 59
+  },
+  "effects": [],
+  "parameterRawValues": {
+    "PanelGain": 42,
+    "TemporaryGain": 38,
+    "Bass": 54,
+    "Middle": 62,
+    "Treble": 59,
+    "DelayTime": 342,
+    "DelayFeedback": 0,
+    "ReverbLevel": 12,
+    "Volume": 68
+  },
+  "signalChainDraft": [],
+  "notes": "Synthetic example for offline raw-parameter comparison.",
+  "tags": [
+    "demo"
+  ],
+  "createdAtUtc": "2026-12-19T00:00:00Z",
+  "updatedAtUtc": "2026-12-19T00:00:00Z"
+}

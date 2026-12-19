@@ -36,3 +36,4 @@
 /data/*
 !/data/phase4-effect-catalog.json
 /*.json
+/*.html

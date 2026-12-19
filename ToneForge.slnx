@@ -10,6 +10,7 @@
     <Project Path="src/ToneForge.FullDuplex.Validation/ToneForge.FullDuplex.Validation.csproj" />
     <Project Path="src/ToneForge.RenderPump.Validation/ToneForge.RenderPump.Validation.csproj" />
     <Project Path="src/ToneForge.LiveSafety.Validation/ToneForge.LiveSafety.Validation.csproj" />
+    <Project Path="src/ToneForge.Compare/ToneForge.Compare.csproj" />
     <Project Path="src/ToneForge.Desktop.Validation/ToneForge.Desktop.Validation.csproj" />
     <Project Path="src/ToneForge.Desktop/ToneForge.Desktop.csproj" />
     <Project Path="src/ToneForge.HardwareProbe/ToneForge.HardwareProbe.csproj" />

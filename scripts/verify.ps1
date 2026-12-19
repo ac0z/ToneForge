@@ -63,7 +63,8 @@ try {
     }
     dotnet run --project examples/DelayLab -c Release --no-build
     if ($LASTEXITCODE -ne 0) { throw "Delay measurement failed (exit $LASTEXITCODE)." }
-    Write-Host "PASS $total checks across $($suites.Count) suites plus session replay and delay measurement."
+    & "$PSScriptRoot/check-tools.ps1"
+    Write-Host "PASS $total checks across $($suites.Count) suites plus replay, comparison and delay measurement."
 }
 finally {
     Pop-Location

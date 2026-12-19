@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "a074b392-45d9-4cd1-bd6a-66f10f3f1e42",
+  "name": "Lead • Wide",
+  "amplifierModel": "Simulated KATANA-50",
+  "ampTypeRaw": 4,
+  "eqRawValues": {
+    "Bass": 54,
+    "Middle": 66,
+    "Treble": 59
+  },
+  "effects": [],
+  "parameterRawValues": {
+    "DelayTime": 468,
+    "Treble": 59,
+    "Middle": 66,
+    "Bass": 54,
+    "PanelGain": 42,
+    "TemporaryGain": 74,
+    "Volume": 68,
+    "ReverbLevel": 19,
+    "NoiseSuppressorOn": 1
+  },
+  "signalChainDraft": [],
+  "notes": "Synthetic example for offline raw-parameter comparison.",
+  "tags": [
+    "demo"
+  ],
+  "createdAtUtc": "2026-12-19T00:00:00Z",
+  "updatedAtUtc": "2026-12-19T00:00:00Z"
+}
